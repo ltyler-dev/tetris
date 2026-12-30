@@ -1,4 +1,25 @@
+@'
+# Backup files
+*.bak
+
+# Compiled binaries and object files
+*.o
+*.obj
 *.exe
-*.dsym
-game
-obj/
+*.out
+*.app
+*.pdb
+*.ilk
+build/
+
+# Clangd cache
+.cache/
+
+# VS Code workspace/local files 
+.vscode/
+*.code-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Path C:\Users\tyler\source\repos\tetris\.gitignore

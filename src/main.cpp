@@ -1,25 +1,25 @@
 #include <raylib.h>
-#include "ball.h"
+#include "grid.h" 
 
 int main()
 {
-    const Color darkGreen = {20, 160, 133, 255};
+    const Color darkBlue = {44, 44, 127, 255};
 
-    constexpr int screenWidth = 800;
-    constexpr int screenHeight = 600;
-
-    Ball ball;
-
-    InitWindow(screenWidth, screenHeight, "My first RAYLIB program!");
+    InitWindow(300,600, "raylib Tetris");
     SetTargetFPS(60);
 
-    while (!WindowShouldClose())
-    {
-        ball.Update();
+    Grid grid = Grid();
+    grid.grid[0][0] = 1;
+    grid.grid[3][5] = 4;
+    grid.grid[17][8] = 7;
 
+
+    grid.Print();
+
+    while (!WindowShouldClose() == true){
         BeginDrawing();
-        ClearBackground(darkGreen);
-        ball.Draw();
+        ClearBackground(darkBlue);
+        grid.Draw();
         EndDrawing();
     }
 
